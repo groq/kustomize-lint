@@ -24,7 +24,7 @@ jobs:
           ref: ${{ steps.release.outputs.tag_name }}
         if: ${{ steps.release.outputs.release_created }}
 
-      - uses: cashapp/activate-hermit@v1
+      - uses: cashapp/activate-hermit@8b06fc4d5d6244e2dda86b9fedcfd10510f03483 # v1.1.6
         with:
           cache: "true"
         if: ${{ steps.release.outputs.release_created }}
